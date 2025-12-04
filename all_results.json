@@ -1,0 +1,164 @@
+[
+  {
+    "hyperparameters": {
+      "learning_rate": 0.0001,
+      "batch_size": 64,
+      "conv_channels": [
+        32,
+        64,
+        128
+      ],
+      "dropout_rate": 0.5,
+      "optimizer": "adam"
+    },
+    "best_val_accuracy": 90.7936507936508,
+    "final_val_accuracy": 90.47619047619048,
+    "final_train_accuracy": 83.87755102040816,
+    "timestamp": "2025-12-04T05:11:09.596195"
+  },
+  {
+    "hyperparameters": {
+      "learning_rate": 0.0001,
+      "batch_size": 16,
+      "conv_channels": [
+        32,
+        64
+      ],
+      "dropout_rate": 0.3,
+      "optimizer": "sgd"
+    },
+    "best_val_accuracy": 85.07936507936508,
+    "final_val_accuracy": 85.07936507936508,
+    "final_train_accuracy": 77.95918367346938,
+    "timestamp": "2025-12-04T05:13:27.769948"
+  },
+  {
+    "hyperparameters": {
+      "learning_rate": 0.0001,
+      "batch_size": 32,
+      "conv_channels": [
+        32,
+        64
+      ],
+      "dropout_rate": 0.7,
+      "optimizer": "sgd"
+    },
+    "best_val_accuracy": 62.53968253968254,
+    "final_val_accuracy": 62.22222222222222,
+    "final_train_accuracy": 40.40816326530612,
+    "timestamp": "2025-12-04T05:15:11.280198"
+  },
+  {
+    "hyperparameters": {
+      "learning_rate": 0.0005,
+      "batch_size": 16,
+      "conv_channels": [
+        32,
+        64
+      ],
+      "dropout_rate": 0.3,
+      "optimizer": "sgd"
+    },
+    "best_val_accuracy": 91.74603174603175,
+    "final_val_accuracy": 91.42857142857143,
+    "final_train_accuracy": 89.8639455782313,
+    "timestamp": "2025-12-04T05:18:55.395139"
+  },
+  {
+    "hyperparameters": {
+      "learning_rate": 0.0005,
+      "batch_size": 64,
+      "conv_channels": [
+        32,
+        64
+      ],
+      "dropout_rate": 0.7,
+      "optimizer": "adam"
+    },
+    "best_val_accuracy": 37.77777777777778,
+    "final_val_accuracy": 37.77777777777778,
+    "final_train_accuracy": 20.13605442176871,
+    "timestamp": "2025-12-04T05:20:26.030078"
+  },
+  {
+    "hyperparameters": {
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "conv_channels": [
+        64,
+        128
+      ],
+      "dropout_rate": 0.7,
+      "optimizer": "sgd"
+    },
+    "best_val_accuracy": 66.98412698412699,
+    "final_val_accuracy": 63.492063492063494,
+    "final_train_accuracy": 41.36054421768708,
+    "timestamp": "2025-12-04T05:22:20.037545"
+  },
+  {
+    "hyperparameters": {
+      "learning_rate": 0.0005,
+      "batch_size": 64,
+      "conv_channels": [
+        64,
+        128
+      ],
+      "dropout_rate": 0.7,
+      "optimizer": "sgd"
+    },
+    "best_val_accuracy": 64.76190476190476,
+    "final_val_accuracy": 64.44444444444444,
+    "final_train_accuracy": 46.666666666666664,
+    "timestamp": "2025-12-04T05:24:09.474435"
+  },
+  {
+    "hyperparameters": {
+      "learning_rate": 0.001,
+      "batch_size": 64,
+      "conv_channels": [
+        32,
+        64,
+        128
+      ],
+      "dropout_rate": 0.5,
+      "optimizer": "sgd"
+    },
+    "best_val_accuracy": 86.34920634920636,
+    "final_val_accuracy": 86.34920634920636,
+    "final_train_accuracy": 78.91156462585035,
+    "timestamp": "2025-12-04T05:25:42.741203"
+  },
+  {
+    "hyperparameters": {
+      "learning_rate": 0.0005,
+      "batch_size": 64,
+      "conv_channels": [
+        64,
+        128
+      ],
+      "dropout_rate": 0.7,
+      "optimizer": "adam"
+    },
+    "best_val_accuracy": 24.444444444444443,
+    "final_val_accuracy": 22.857142857142858,
+    "final_train_accuracy": 19.387755102040817,
+    "timestamp": "2025-12-04T05:27:32.880084"
+  },
+  {
+    "hyperparameters": {
+      "learning_rate": 0.0001,
+      "batch_size": 64,
+      "conv_channels": [
+        32,
+        64
+      ],
+      "dropout_rate": 0.3,
+      "optimizer": "adam"
+    },
+    "best_val_accuracy": 92.06349206349206,
+    "final_val_accuracy": 91.74603174603175,
+    "final_train_accuracy": 90.61224489795919,
+    "timestamp": "2025-12-04T05:29:10.513547"
+  }
+]

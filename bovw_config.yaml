@@ -1,0 +1,100 @@
+# Bag of Visual Words 配置
+bovw:
+  # 特征提取配置
+  feature_extractor:
+    type: "sift"  # 可选: sift, surf, orb, hog
+    n_features: 0  # 0表示提取所有特征
+    contrast_threshold: 0.04
+    edge_threshold: 10
+    n_octave_layers: 3
+    sigma: 1.6
+    
+  # 视觉词典配置
+  vocabulary:
+    type: "kmeans"  # 可选: kmeans, hierarchical, gmm
+    size: 500  # 词典大小
+    max_iter: 300
+    n_init: 10
+    random_state: 42
+    tol: 1e-4
+    
+  # 特征编码配置
+  encoding:
+    type: "bow"  # 可选: bow, vlad, fisher
+    normalization: "l2"  # 可选: l1, l2, none
+    spatial_pyramid: false
+    pyramid_levels: [1, 2, 4]
+    vlad_k: 64  # VLAD编码的聚类数
+    
+  # 分类器配置
+  classifier:
+    type: "svm"  # 可选: svm, random_forest, logistic_regression, knn
+    # SVM特定参数
+    svm:
+      C: 1.0
+      kernel: "rbf"  # linear, rbf, poly, sigmoid
+      gamma: "scale"  # scale, auto 或具体数值
+      degree: 3  # poly核的度数
+      probability: true
+    # 随机森林特定参数
+    random_forest:
+      n_estimators: 100
+      max_depth: null
+      min_samples_split: 2
+      min_samples_leaf: 1
+      random_state: 42
+    # 逻辑回归特定参数
+    logistic_regression:
+      C: 1.0
+      penalty: "l2"
+      solver: "lbfgs"
+      max_iter: 1000
+      random_state: 42
+    # KNN特定参数
+    knn:
+      n_neighbors: 5
+      weights: "uniform"  # uniform, distance
+      algorithm: "auto"
+      
+  # 训练配置
+  training:
+    use_tfidf: true
+    cross_validation_folds: 5
+    grid_search: true
+    grid_search_cv: 3
+    n_jobs: -1  # 使用所有CPU核心
+    
+  # 数据预处理配置
+  preprocessing:
+    resize: true
+    target_size: [128, 128]
+    convert_to_grayscale: false
+    normalize: true
+    normalize_mean: [0.485, 0.456, 0.406]
+    normalize_std: [0.229, 0.224, 0.225]
+    
+  # 评估配置
+  evaluation:
+    save_confusion_matrix: true
+    save_classification_report: true
+    save_roc_curve: true
+    figure_format: "png"
+    figure_dpi: 300
+    
+  # 实验跟踪
+  experiment:
+    name: "bovw_experiment_1"
+    save_model: true
+    save_vocabulary: true
+    save_features: false
+    output_dir: "bovw_results"
+    log_level: "INFO"
+
+# 超参数搜索空间（用于网格搜索）
+hyperparameter_search:
+  feature_extractor_types: ["sift", "surf", "orb"]
+  vocabulary_sizes: [100, 300, 500, 1000]
+  classifier_types: ["svm", "random_forest", "logistic_regression"]
+  svm_c_values: [0.1, 1.0, 10.0]
+  svm_kernels: ["linear", "rbf"]
+  random_forest_n_estimators: [50, 100, 200]

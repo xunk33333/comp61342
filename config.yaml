@@ -1,0 +1,48 @@
+# CNN 模型配置
+model:
+  input_channels: 3
+  input_size: 128
+  num_classes: 4
+  conv_channels: [32, 64, 128]
+  fc_sizes: [256, 128]
+  dropout_rate: 0.5
+  use_batch_norm: true
+
+# 训练配置
+training:
+  batch_size: 32
+  num_epochs: 20
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  optimizer: "adam"  # adam, sgd, rmsprop
+  scheduler_step_size: 10
+  scheduler_gamma: 0.1
+  random_seed: 42  # 确保可重复性的随机种子
+
+# 数据配置
+data:
+  selected_classes: ["cup", "plate", "soap", "sponge","dishwashing-detergent","laundry-detergent","sprayer"]
+  days_to_use: ["day1", "day3"]
+  max_samples_per_class: 300
+  train_ratio: 0.7
+  val_ratio: 0.15
+  test_ratio: 0.15
+  image_size: 128
+  normalize_mean: [0.485, 0.456, 0.406]
+  normalize_std: [0.229, 0.224, 0.225]
+
+# 超参数搜索空间（用于调优）
+hyperparameter_search:
+  learning_rates: [0.001, 0.0005, 0.0001]
+  batch_sizes: [16, 32, 64]
+  conv_channels_options: [[32, 64], [64, 128], [32, 64, 128]]
+  dropout_rates: [0.3, 0.5, 0.7]
+  optimizers: ["adam", "sgd"]
+
+# 可视化配置
+visualization:
+  save_figures: true
+  figure_format: "png"
+  figure_dpi: 300
+  color_palette: "viridis"
+  confusion_matrix_normalize: true
